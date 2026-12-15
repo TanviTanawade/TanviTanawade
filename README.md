@@ -1,4 +1,4 @@
-Hi there 👋 I'm Tanvi Tanawade
+Hi there 👋 I'm Tanvi
 
 I'm a 2nd-year Artificial Intelligence & Data Science engineering student passionate about solving real-world problems with Python, Data Analysis, and Machine Learning.
 • 🔭 Currently building: KisanLink-AI — A Mandi crop price prediction & partial-selling advisory dashboard
